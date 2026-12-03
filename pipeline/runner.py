@@ -12,7 +12,7 @@ from db.database import save_jobs_to_db
 def run_job_discovery_pipeline():
     ts = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
     print("=" * 74)
-    print(f"  PERSONAL JOB-DISCOVERY AGENT — Rugved Rajesh Chandekar")
+    print(f"  PERSONAL JOB-DISCOVERY AGENT — Rugved Chandekar")
     print(f"  Timestamp: {ts}")
     print("=" * 74)
 
@@ -128,7 +128,7 @@ def run_job_discovery_pipeline():
     lines = [
         "=" * 74,
         f"  ELIGIBLE JOBS — {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
-        f"  Candidate: Rugved Rajesh Chandekar | B.Tech IT 2026 | Entry Level India",
+        f"  Candidate: Rugved Chandekar | B.Tech IT 2026 | Entry Level India",
         f"  Total Eligible: {len(eligible_jobs)}",
         "=" * 74, ""
     ]
